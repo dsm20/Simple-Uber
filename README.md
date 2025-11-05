@@ -1,3 +1,5 @@
+## NOTE:
+This project lived inside WSL and as part of my effort to bring things to GitHub, I am importing in large single commits. There may be random/useless files here, please excuse them until I have time to clean up this repo.
 # Simple Uber
 
 An old C++ program of mine that models the interaction between Uber riders and drivers, supporting basic ride requests and cancellations, with data stored in plain text files. Essentially an ultra-simplstic implementation of the "backend" that could be found in a ride sharing service.
